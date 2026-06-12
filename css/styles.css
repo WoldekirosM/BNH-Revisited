@@ -1,0 +1,54 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: center;
+  background-color: white;
+  color: #222222;
+}
+
+main {
+  max-width: 700px;
+  margin: 40px auto;
+}
+
+h2 {
+  text-align: center;
+}
+
+ul {
+  display: inline-block;
+  text-align: left;
+  margin: 20px auto;
+}
+
+hr {
+  width: 60%;
+  margin: 20px auto;
+}
+
+button {
+  padding: 10px 20px;
+  margin: 5px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+#resultBox {
+  display: inline-block;
+  text-align: left;
+  border: 1px solid #333333;
+  background-color: #eeeeee;
+  padding: 15px 30px;
+  margin: 20px auto;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+#scoreBox {
+  display: inline-block;
+  text-align: left;
+  margin: 15px auto;
+}
+
+.hidden {
+  display: none;
+}
